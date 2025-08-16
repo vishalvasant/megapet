@@ -52,7 +52,7 @@ If you use Composer, these dependencies should be handled automatically. If you 
 Simple usage looks like:
 
 ```php
-$stripe = new \Stripe\StripeClient('sk_test_BQokikJOvBiI2HlWgH4olfQ2');
+$stripe = new \Stripe\StripeClient('');
 $customer = $stripe->customers->create([
     'description' => 'example customer',
     'email' => 'email@example.com',
@@ -160,7 +160,7 @@ $customers = $stripe->customers->all([],[
     'stripe_account' => 'acct_...'
 ]);
 
-$stripe->customers->retrieve('cus_123456789', [], [
+$stripe->customers->retrieve('', [], [
     'api_key' => 'sk_test_...',
     'stripe_account' => 'acct_...'
 ]);
