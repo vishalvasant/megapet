@@ -1,0 +1,23 @@
+{
+    "Botble\\ACL\\Models\\UserMeta": [
+        "65b83ad065dbeb5292d94ab9580d9273@user-meta-1"
+    ],
+    "Botble\\Base\\Models\\AdminNotification": [
+        "91ca94b722506f03892a158294e61ceb@admin-notifications-count"
+    ],
+    "Botble\\Contact\\Models\\Contact": [
+        "0c175e4a57799ccc0d2967044852a2f8@unread-contacts",
+        "0c175e4a57799ccc0d2967044852a2f8@unread-contacts-count"
+    ],
+    "Botble\\Ecommerce\\Models\\ProductCategory": [
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_431da9473917ac332b07d5384e8d6725",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_619548579b104e9276b6c0ad5bb0e123",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_890bbc6e0ae0cd6ffab0589b3f9bd4b7",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_153f6b331861970ff762081f8a8a4bfd",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_911de013d6824cddd8d2362ba79e2f06",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_b43c22328c8c7e657ef109eb92b0fe5b",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_rendering_select9caf02f1264a43e666fcdd853ee25ee7",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_9caf02f1264a43e666fcdd853ee25ee7",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_rendering_selectfb7702e3e2eb4e0c85835227d9138a35"
+    ]
+}
